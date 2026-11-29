@@ -1,5 +1,16 @@
 # Round two: before / after
 
+## Homepage on the submitted branch
+
+The following captures use commit `8b0e2a4` with upstream `1.20.28`. Both views use the same two works as the original comparisons. They show the current navigation and how the index appears on the public home.
+
+| Viewer | Desktop, 1440 x 900 | Phone, 390 x 844 |
+| --- | --- | --- |
+| Signed-in member | [Member home](integrated/zh-desktop-home.png) | [Member home](integrated/zh-phone-home.png) |
+| Signed-out public reader | [Public home](integrated/zh-desktop-public-home.png) | [Public home](integrated/zh-phone-public-home.png) |
+
+## Original round-two comparison
+
 Matched pairs were taken with the same script, with system Google Chrome driven by Playwright. Each set was taken first thing on a freshly seeded local preview, so the sample content (2 works, 4 threads) and the view counts match. "Before" is `4fe9169` (Margins); "after" is `feat/first-lines` (`a74709b`). Desktop is 1440×900 at 1×; phone is 390×844 at 2× with touch. File names are `<lang>-<width>-<step>`.
 
 ## The journey: first screen → open a piece → back
